@@ -7,13 +7,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 40830,
-            "dm": 44209,
-            "favorite": 62118,
-            "like": 98146,
+            "coin": 40848,
+            "dm": 44211,
+            "favorite": 62139,
+            "like": 98185,
             "reply": 5065,
-            "share": 7876,
-            "view": 20626673
+            "share": 7877,
+            "view": 20632564
         }
     },
     {
@@ -24,13 +24,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 18143,
+            "coin": 18153,
             "dm": 22726,
-            "favorite": 5235,
-            "like": 31337,
+            "favorite": 5239,
+            "like": 31342,
             "reply": 967,
             "share": 817,
-            "view": 5394466
+            "view": 5395405
         }
     },
     {
@@ -41,13 +41,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 15112,
+            "coin": 15116,
             "dm": 7906,
-            "favorite": 4015,
-            "like": 24956,
+            "favorite": 4017,
+            "like": 24959,
             "reply": 858,
-            "share": 475,
-            "view": 4405091
+            "share": 476,
+            "view": 4405653
         }
     },
     {
@@ -60,11 +60,11 @@
         "stat": {
             "coin": 15742,
             "dm": 8044,
-            "favorite": 4017,
+            "favorite": 4018,
             "like": 25033,
             "reply": 928,
             "share": 491,
-            "view": 4809947
+            "view": 4810480
         }
     },
     {
@@ -75,13 +75,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 15659,
+            "coin": 15661,
             "dm": 8411,
-            "favorite": 3623,
-            "like": 22337,
-            "reply": 1149,
+            "favorite": 3625,
+            "like": 22340,
+            "reply": 1150,
             "share": 543,
-            "view": 4326595
+            "view": 4327271
         }
     },
     {
@@ -94,11 +94,11 @@
         "stat": {
             "coin": 17418,
             "dm": 6408,
-            "favorite": 3875,
-            "like": 25173,
+            "favorite": 3876,
+            "like": 25174,
             "reply": 789,
             "share": 395,
-            "view": 4029306
+            "view": 4029783
         }
     },
     {
@@ -109,13 +109,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 17528,
+            "coin": 17530,
             "dm": 8284,
-            "favorite": 3356,
-            "like": 24210,
+            "favorite": 3358,
+            "like": 24212,
             "reply": 958,
             "share": 408,
-            "view": 3867127
+            "view": 3867610
         }
     },
     {
@@ -126,13 +126,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 14065,
-            "dm": 6513,
-            "favorite": 2835,
-            "like": 20765,
+            "coin": 14069,
+            "dm": 6514,
+            "favorite": 2837,
+            "like": 20768,
             "reply": 1050,
             "share": 358,
-            "view": 3692670
+            "view": 3693292
         }
     },
     {
@@ -145,11 +145,11 @@
         "stat": {
             "coin": 15328,
             "dm": 6748,
-            "favorite": 2992,
-            "like": 21547,
+            "favorite": 2993,
+            "like": 21553,
             "reply": 1336,
             "share": 435,
-            "view": 3782161
+            "view": 3782677
         }
     },
     {
@@ -162,11 +162,11 @@
         "stat": {
             "coin": 16145,
             "dm": 7016,
-            "favorite": 4684,
-            "like": 27020,
+            "favorite": 4687,
+            "like": 27024,
             "reply": 1562,
             "share": 684,
-            "view": 5132026
+            "view": 5132720
         }
     },
     {
@@ -177,13 +177,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 14596,
-            "dm": 9845,
+            "coin": 14598,
+            "dm": 9846,
             "favorite": 3200,
-            "like": 22053,
+            "like": 22059,
             "reply": 950,
             "share": 405,
-            "view": 4347940
+            "view": 4348525
         }
     },
     {
@@ -194,13 +194,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 13763,
-            "dm": 4856,
-            "favorite": 3065,
-            "like": 21137,
+            "coin": 13764,
+            "dm": 4857,
+            "favorite": 3069,
+            "like": 21140,
             "reply": 904,
             "share": 351,
-            "view": 3777943
+            "view": 3778501
         }
     },
     {
@@ -211,13 +211,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 12848,
-            "dm": 4252,
-            "favorite": 3045,
-            "like": 19974,
+            "coin": 12849,
+            "dm": 4254,
+            "favorite": 3046,
+            "like": 19977,
             "reply": 714,
             "share": 289,
-            "view": 3723609
+            "view": 3724378
         }
     },
     {
@@ -230,11 +230,11 @@
         "stat": {
             "coin": 13298,
             "dm": 4775,
-            "favorite": 2636,
-            "like": 19396,
+            "favorite": 2638,
+            "like": 19401,
             "reply": 862,
             "share": 275,
-            "view": 3549456
+            "view": 3549988
         }
     },
     {
@@ -245,13 +245,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 14353,
+            "coin": 14355,
             "dm": 5114,
-            "favorite": 3871,
-            "like": 21293,
+            "favorite": 3875,
+            "like": 21300,
             "reply": 825,
             "share": 306,
-            "view": 3670122
+            "view": 3670868
         }
     },
     {
@@ -262,13 +262,13 @@
         "type": 0,
         "type_title": "正片",
         "stat": {
-            "coin": 43090,
-            "dm": 12232,
-            "favorite": 9213,
-            "like": 46896,
+            "coin": 43096,
+            "dm": 12237,
+            "favorite": 9216,
+            "like": 46905,
             "reply": 4332,
             "share": 1217,
-            "view": 5059980
+            "view": 5061349
         }
     },
     {
@@ -285,7 +285,7 @@
             "like": 2683,
             "reply": 160,
             "share": 119,
-            "view": 738958
+            "view": 738995
         }
     },
     {
@@ -302,7 +302,7 @@
             "like": 7792,
             "reply": 704,
             "share": 223,
-            "view": 3187102
+            "view": 3187131
         }
     },
     {
@@ -319,7 +319,7 @@
             "like": 1842,
             "reply": 116,
             "share": 138,
-            "view": 533009
+            "view": 533028
         }
     },
     {
@@ -332,11 +332,11 @@
         "stat": {
             "coin": 394,
             "dm": 27,
-            "favorite": 348,
-            "like": 1498,
+            "favorite": 349,
+            "like": 1499,
             "reply": 161,
             "share": 71,
-            "view": 272665
+            "view": 272706
         }
     },
     {
@@ -349,11 +349,11 @@
         "stat": {
             "coin": 437,
             "dm": 95,
-            "favorite": 505,
-            "like": 2048,
+            "favorite": 506,
+            "like": 2049,
             "reply": 233,
             "share": 108,
-            "view": 311178
+            "view": 311202
         }
     },
     {
@@ -370,7 +370,7 @@
             "like": 1113,
             "reply": 141,
             "share": 129,
-            "view": 189502
+            "view": 189508
         }
     },
     {
@@ -387,7 +387,7 @@
             "like": 779,
             "reply": 83,
             "share": 26,
-            "view": 140679
+            "view": 140684
         }
     },
     {
@@ -404,7 +404,7 @@
             "like": 835,
             "reply": 140,
             "share": 28,
-            "view": 139162
+            "view": 139167
         }
     },
     {
@@ -421,7 +421,7 @@
             "like": 913,
             "reply": 97,
             "share": 46,
-            "view": 126659
+            "view": 126660
         }
     },
     {
@@ -438,7 +438,7 @@
             "like": 899,
             "reply": 111,
             "share": 35,
-            "view": 126519
+            "view": 126520
         }
     },
     {
@@ -455,7 +455,7 @@
             "like": 2332,
             "reply": 544,
             "share": 294,
-            "view": 262191
+            "view": 262193
         }
     },
     {
@@ -472,7 +472,7 @@
             "like": 2550,
             "reply": 504,
             "share": 316,
-            "view": 293219
+            "view": 293221
         }
     },
     {
@@ -489,7 +489,7 @@
             "like": 2497,
             "reply": 441,
             "share": 205,
-            "view": 277065
+            "view": 277069
         }
     },
     {
@@ -506,7 +506,7 @@
             "like": 750,
             "reply": 36,
             "share": 17,
-            "view": 298185
+            "view": 298193
         }
     },
     {
@@ -523,7 +523,7 @@
             "like": 854,
             "reply": 21,
             "share": 18,
-            "view": 398316
+            "view": 398325
         }
     },
     {
@@ -540,7 +540,7 @@
             "like": 823,
             "reply": 13,
             "share": 22,
-            "view": 350813
+            "view": 350819
         }
     },
     {
@@ -557,7 +557,7 @@
             "like": 2554,
             "reply": 238,
             "share": 54,
-            "view": 698786
+            "view": 698792
         }
     },
     {
@@ -574,7 +574,7 @@
             "like": 3186,
             "reply": 198,
             "share": 77,
-            "view": 1123424
+            "view": 1123431
         }
     },
     {
@@ -591,7 +591,7 @@
             "like": 3847,
             "reply": 287,
             "share": 82,
-            "view": 1068072
+            "view": 1068078
         }
     },
     {
@@ -608,7 +608,7 @@
             "like": 2899,
             "reply": 200,
             "share": 37,
-            "view": 912626
+            "view": 912629
         }
     },
     {
@@ -625,7 +625,7 @@
             "like": 3445,
             "reply": 339,
             "share": 46,
-            "view": 1031023
+            "view": 1031027
         }
     },
     {
@@ -642,7 +642,7 @@
             "like": 3926,
             "reply": 321,
             "share": 63,
-            "view": 1031773
+            "view": 1031776
         }
     },
     {
@@ -659,7 +659,7 @@
             "like": 4228,
             "reply": 361,
             "share": 49,
-            "view": 1026735
+            "view": 1026740
         }
     },
     {
@@ -673,10 +673,10 @@
             "coin": 1311,
             "dm": 29,
             "favorite": 365,
-            "like": 3046,
+            "like": 3045,
             "reply": 197,
             "share": 28,
-            "view": 810439
+            "view": 810446
         }
     },
     {
@@ -689,11 +689,11 @@
         "stat": {
             "coin": 1039,
             "dm": 35,
-            "favorite": 239,
+            "favorite": 240,
             "like": 2751,
             "reply": 122,
             "share": 39,
-            "view": 848987
+            "view": 848991
         }
     },
     {
@@ -710,7 +710,7 @@
             "like": 2751,
             "reply": 127,
             "share": 29,
-            "view": 749442
+            "view": 749447
         }
     },
     {
@@ -727,7 +727,7 @@
             "like": 3064,
             "reply": 123,
             "share": 46,
-            "view": 791685
+            "view": 791690
         }
     },
     {
@@ -744,7 +744,7 @@
             "like": 2871,
             "reply": 162,
             "share": 31,
-            "view": 760903
+            "view": 760910
         }
     },
     {
@@ -761,7 +761,7 @@
             "like": 3365,
             "reply": 176,
             "share": 25,
-            "view": 708509
+            "view": 708522
         }
     },
     {
@@ -775,10 +775,10 @@
             "coin": 111,
             "dm": 10,
             "favorite": 661,
-            "like": 847,
+            "like": 849,
             "reply": 46,
             "share": 33,
-            "view": 121570
+            "view": 121730
         }
     },
     {
@@ -789,13 +789,13 @@
         "type": 2,
         "type_title": "特别花絮",
         "stat": {
-            "coin": 44,
+            "coin": 46,
             "dm": 0,
             "favorite": 46,
-            "like": 256,
+            "like": 258,
             "reply": 12,
             "share": 10,
-            "view": 28888
+            "view": 29036
         }
     },
     {
@@ -808,11 +808,11 @@
         "stat": {
             "coin": 86,
             "dm": 10,
-            "favorite": 117,
+            "favorite": 118,
             "like": 1783,
             "reply": 69,
             "share": 14,
-            "view": 100554
+            "view": 100634
         }
     },
     {
@@ -826,10 +826,10 @@
             "coin": 83,
             "dm": 0,
             "favorite": 119,
-            "like": 218,
+            "like": 219,
             "reply": 11,
             "share": 6,
-            "view": 125437
+            "view": 126273
         }
     },
     {
@@ -842,11 +842,11 @@
         "stat": {
             "coin": 112,
             "dm": 6,
-            "favorite": 296,
-            "like": 463,
+            "favorite": 297,
+            "like": 466,
             "reply": 22,
-            "share": 23,
-            "view": 198120
+            "share": 24,
+            "view": 199039
         }
     },
     {
@@ -860,10 +860,10 @@
             "coin": 69,
             "dm": 4,
             "favorite": 30,
-            "like": 173,
+            "like": 174,
             "reply": 7,
             "share": 5,
-            "view": 118423
+            "view": 118470
         }
     },
     {
@@ -876,11 +876,11 @@
         "stat": {
             "coin": 64,
             "dm": 3,
-            "favorite": 32,
+            "favorite": 31,
             "like": 166,
             "reply": 11,
             "share": 7,
-            "view": 198033
+            "view": 198057
         }
     },
     {
@@ -893,11 +893,11 @@
         "stat": {
             "coin": 69,
             "dm": 8,
-            "favorite": 36,
+            "favorite": 37,
             "like": 171,
             "reply": 10,
             "share": 33,
-            "view": 170479
+            "view": 170500
         }
     },
     {
@@ -914,7 +914,7 @@
             "like": 355,
             "reply": 22,
             "share": 12,
-            "view": 222205
+            "view": 222217
         }
     },
     {
@@ -931,7 +931,7 @@
             "like": 204,
             "reply": 4,
             "share": 7,
-            "view": 107645
+            "view": 107654
         }
     },
     {
@@ -948,7 +948,7 @@
             "like": 231,
             "reply": 19,
             "share": 8,
-            "view": 200499
+            "view": 200509
         }
     },
     {
@@ -965,7 +965,7 @@
             "like": 124,
             "reply": 5,
             "share": 4,
-            "view": 106619
+            "view": 106630
         }
     },
     {
@@ -978,11 +978,11 @@
         "stat": {
             "coin": 166,
             "dm": 21,
-            "favorite": 152,
-            "like": 693,
+            "favorite": 154,
+            "like": 694,
             "reply": 27,
             "share": 18,
-            "view": 301127
+            "view": 301228
         }
     },
     {
@@ -993,13 +993,13 @@
         "type": 2,
         "type_title": "特别花絮",
         "stat": {
-            "coin": 107,
+            "coin": 109,
             "dm": 15,
             "favorite": 108,
-            "like": 921,
+            "like": 923,
             "reply": 49,
             "share": 18,
-            "view": 244038
+            "view": 244109
         }
     },
     {
@@ -1016,7 +1016,7 @@
             "like": 91,
             "reply": 4,
             "share": 4,
-            "view": 106416
+            "view": 106432
         }
     },
     {
@@ -1030,10 +1030,10 @@
             "coin": 65,
             "dm": 3,
             "favorite": 46,
-            "like": 394,
+            "like": 395,
             "reply": 17,
             "share": 13,
-            "view": 182191
+            "view": 182207
         }
     },
     {
@@ -1050,7 +1050,7 @@
             "like": 456,
             "reply": 22,
             "share": 10,
-            "view": 178462
+            "view": 178476
         }
     },
     {
@@ -1067,7 +1067,7 @@
             "like": 183,
             "reply": 19,
             "share": 5,
-            "view": 133649
+            "view": 133662
         }
     },
     {
@@ -1084,7 +1084,7 @@
             "like": 173,
             "reply": 14,
             "share": 7,
-            "view": 143248
+            "view": 143265
         }
     },
     {
@@ -1095,13 +1095,13 @@
         "type": 2,
         "type_title": "特别花絮",
         "stat": {
-            "coin": 48,
+            "coin": 50,
             "dm": 7,
             "favorite": 38,
-            "like": 112,
+            "like": 113,
             "reply": 11,
             "share": 6,
-            "view": 122018
+            "view": 122041
         }
     },
     {
@@ -1118,7 +1118,7 @@
             "like": 105,
             "reply": 7,
             "share": 7,
-            "view": 108590
+            "view": 108601
         }
     },
     {
@@ -1135,7 +1135,7 @@
             "like": 111,
             "reply": 1,
             "share": 3,
-            "view": 114551
+            "view": 114562
         }
     },
     {
@@ -1152,7 +1152,7 @@
             "like": 55,
             "reply": 1,
             "share": 1,
-            "view": 90942
+            "view": 90950
         }
     },
     {
@@ -1169,7 +1169,7 @@
             "like": 174,
             "reply": 9,
             "share": 2,
-            "view": 148529
+            "view": 148538
         }
     },
     {
@@ -1186,7 +1186,7 @@
             "like": 93,
             "reply": 1,
             "share": 4,
-            "view": 104022
+            "view": 104031
         }
     },
     {
@@ -1203,7 +1203,7 @@
             "like": 229,
             "reply": 77,
             "share": 30,
-            "view": 154187
+            "view": 154199
         }
     }
 ]
